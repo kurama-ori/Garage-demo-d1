@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Team H Garage | Carrosserie et peinture à Itaosy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            background: #16181b;
+            color: #eee;
+            font: 17px/1.6 Archivo, sans-serif
+        }
+
+        a {
+            color: #ffb400
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 2;
+            background: #16181bf2;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding: 12px 20px;
+            border-bottom: 3px solid #ffb400
+        }
+
+        nav a {
+            color: #eee;
+            text-decoration: none
+        }
+
+        nav strong {
+            margin-right: auto
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: grid;
+            align-content: end;
+            padding: 40px max(20px, 50% - 470px);
+            background: linear-gradient(#0003, #16181b), url("https://commons.wikimedia.org/wiki/Special:FilePath/Car_repair_in_an_auto_shop_with_tools_and_equipment_present_on_the_floor_and_a_partially_disassembled_vehicle_on_a_lift.jpg?width=1600") center/cover
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 8vw, 4.5rem);
+            font-weight: 900;
+            line-height: 1;
+            margin: 0
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-top: 0
+        }
+
+        section {
+            max-width: 980px;
+            margin: auto;
+            padding: 56px 20px
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ffb400;
+            color: #16181b;
+            padding: 14px 22px;
+            font: 600 1rem Archivo, sans-serif;
+            text-decoration: none;
+            border: 0;
+            border-radius: 4px;
+            cursor: pointer
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 18px
+        }
+
+        article {
+            border-top: 4px solid #ffb400;
+            background: #212429;
+            padding: 18px
+        }
+
+        figure {
+            margin: 0
+        }
+
+        img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            display: block;
+            background: #2b2f35
+        }
+
+        .big img {
+            height: auto
+        }
+
+        figcaption {
+            font-size: 14px;
+            color: #aaa
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 6px 0 14px;
+            background: #212429;
+            color: #eee;
+            border: 1px solid #555;
+            font: inherit
+        }
+
+        details {
+            border-bottom: 1px solid #444;
+            padding: 12px 0
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 600
+        }
+
+        iframe {
+            width: 100%;
+            height: 320px;
+            border: 0
+        }
+
+        footer {
+            padding: 24px 20px 90px;
+            font-size: 13px;
+            color: #aaa;
+            text-align: center
+        }
+
+        .float {
+            position: fixed;
+            right: 16px;
+            bottom: 16px
+        }
+    </style>
+</head>
+
+<body>
+    <nav><strong>Votre Garage</strong><a href="#services">Services</a><a href="#photos">Photos</a><a
+            href="#devis">Devis</a><a href="#contact">Contact</a></nav>
+    <header class="hero">
+        <h1>Votre voiture comme neuve</h1>
+        <p>Carrosserie, peinture et lustrage à Itaosy, Antananarivo.</p>
+        <p><a class="btn" href="#devis">Demander un devis</a></p>
+    </header>
+    <section id="services">
+        <h2>Nos services</h2>
+        <div class="grid">
+            <article>
+                <h3>Carrosserie</h3>
+                <p>Redressage des bosses et remise en forme des éléments abîmés.</p>
+            </article>
+            <article>
+                <h3>Peinture</h3>
+                <p>Retouche d’un élément ou peinture complète, avec choix de la teinte.</p>
+            </article>
+            <article>
+                <h3>Lustrage</h3>
+                <p>Polissage pour redonner de l’éclat et atténuer les micro-rayures.</p>
+            </article>
+        </div>
+    </section>
+    <section id="photos">
+        <h2>Avant et après</h2>
+        <div class="big">
+            <figure><img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/BodyworkPaintjob%28before-after%29.jpg?width=900"
+                    alt="Exemple de réparation (photo d’illustration)" loading="lazy">
+                <figcaption>Exemple de réparation (photo d’illustration)</figcaption>
+            </figure>
+        </div>
+    </section>
+    <section>
+        <h2>L’atelier</h2>
+        <div class="grid">
+            <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kabina_Lakiernicza_2.jpg?width=900"
+                    alt="Cabine de peinture (illustration)" loading="lazy">
+                <figcaption>Cabine de peinture (illustration)</figcaption>
+            </figure>
+            <figure><img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Sparkle_Auto_Body_-_panoramio.jpg?width=900"
+                    alt="Atelier de carrosserie (illustration)" loading="lazy">
+                <figcaption>Atelier de carrosserie (illustration)</figcaption>
+            </figure>
+            <figure><img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Several_damaged_cars_and_an_engine_in_a_repair_shop.jpg?width=900"
+                    alt="Véhicules à réparer (illustration)" loading="lazy">
+                <figcaption>Véhicules à réparer (illustration)</figcaption>
+            </figure>
+        </div>
+    </section>
+    <section>
+        <h2>Comment ça se passe</h2>
+        <ol>
+            <li>Vous envoyez des photos des dégâts.</li>
+            <li>Nous examinons le véhicule.</li>
+            <li>Vous validez le devis.</li>
+            <li>Nous réparons, puis vous vérifiez à la livraison.</li>
+        </ol>
+    </section>
+    <section id="devis">
+        <h2>Demander un devis</h2>
+        <form
+            onsubmit="event.preventDefault();location.href='https://wa.me/261385144910?text='+encodeURIComponent('Bonjour, je suis '+n.value+'. Voiture : '+v.value+'. Service : '+s.value+'. '+m.value)">
+            <label>Votre nom<input id="n" required></label><label>Marque et modèle<input id="v" required></label>
+            <label>Service<select id="s">
+                    <option>Carrosserie</option>
+                    <option>Peinture</option>
+                    <option>Lustrage</option>
+                </select></label>
+            <label>Description des dégâts<textarea id="m" rows="4"></textarea></label><button class="btn">Envoyer sur
+                WhatsApp</button>
+        </form>
+    </section>
+    <section>
+        <h2>Questions fréquentes</h2>
+        <details>
+            <summary>Comment obtenir un devis ?</summary>
+            <p>Envoyez des photos des dégâts par WhatsApp. Le prix est confirmé après examen du véhicule.</p>
+        </details>
+        <details>
+            <summary>Combien de temps durent les travaux ?</summary>
+            <p>Cela dépend des dégâts. Le délai est annoncé avec le devis.</p>
+        </details>
+        <details>
+            <summary>Faut-il prendre rendez-vous ?</summary>
+            <p>Appelez avant de passer, pour être sûr d’être reçu.</p>
+        </details>
+    </section>
+    <section id="contact">
+        <h2>Nous trouver</h2>
+        <p>Itaosy, Antananarivo<br><a href="tel:+261385144910">03X XX XXX XX</a><br>Horaires : à confirmer</p>
+        <iframe title="Carte d’Itaosy" loading="lazy"
+            src="https://maps.google.com/maps?q=Itaosy,Antananarivo&output=embed"></iframe>
+    </section>
+    <footer>Maquette de démonstration, contenu à valider. Photos d’illustration de Wikimedia Commons, auteurs et
+        licences : <a
+            href="https://commons.wikimedia.org/wiki/File:Car_repair_in_an_auto_shop_with_tools_and_equipment_present_on_the_floor_and_a_partially_disassembled_vehicle_on_a_lift.jpg">photo
+            1</a>, <a href="https://commons.wikimedia.org/wiki/File:Kabina_Lakiernicza_2.jpg">photo 2</a>, <a
+            href="https://commons.wikimedia.org/wiki/File:BodyworkPaintjob%28before-after%29.jpg">photo 3</a>, <a
+            href="https://commons.wikimedia.org/wiki/File:Sparkle_Auto_Body_-_panoramio.jpg">photo 4</a>, <a
+            href="https://commons.wikimedia.org/wiki/File:Several_damaged_cars_and_an_engine_in_a_repair_shop.jpg">photo
+            5</a>.</footer>
+    <a class="btn float"
+        href="https://wa.me/261385144910?text=Bonjour%20Team%20H%20Garage%2C%20je%20voudrais%20un%20devis.">WhatsApp</a>
+</body>
+
+</html>
